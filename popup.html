@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body {
+      font-family: 'Roboto', Arial, sans-serif;
+      width: 180px;
+      padding: 12px;
+      margin: 0;
+      background-color: #0f0f0f;
+      color: #f1f1f1;
+    }
+    h3 {
+      margin: 0 0 10px 0;
+      font-size: 14px;
+      border-bottom: 1px solid #3f3f3f;
+      padding-bottom: 6px;
+    }
+    label {
+      font-size: 11px;
+      display: block;
+      margin-bottom: 6px;
+      color: #aaa;
+    }
+    input[type="number"] {
+      width: 100%;
+      padding: 6px;
+      background: #212121;
+      border: 1px solid #3f3f3f;
+      border-radius: 4px;
+      color: #fff;
+      font-weight: bold;
+      box-sizing: border-box;
+      margin-bottom: 10px;
+    }
+    input[type="range"] {
+      width: 100%;
+      margin: 4px 0 8px 0;
+      accent-color: #ff0000;
+      cursor: pointer;
+    }
+    .status {
+      font-size: 10px;
+      color: #2ba640;
+      margin-top: 4px;
+      text-align: right;
+    }
+  </style>
+</head>
+<body>
+  <h3>Speed Settings</h3>
+  <label for="increment">Scroll Increment Value:</label>
+  <input type="number" id="increment" min="0.05" max="1.00" step="0.05" value="0.25">
+  <input type="range" id="increment-slider" min="0.05" max="1.00" step="0.05" value="0.25">
+  <script src="popup.js"></script>
+</body>
+</html>
