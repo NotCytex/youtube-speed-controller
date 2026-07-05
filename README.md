@@ -1,7 +1,8 @@
 ## Youtube Speed Controller
 A lightweight, Firefox extension that grants you full control over YouTube playback speed.
+https://addons.mozilla.org/en-US/firefox/addon/youtube-speedometer/
 
-## How to install
+## How to install locally
 1. Open Firefox and type about:debugging into the address bar, then press Enter.
 2. Click on This Firefox in the left-hand sidebar menu.
 3. Click the Load Temporary Add-on... button.
